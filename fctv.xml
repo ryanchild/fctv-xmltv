@@ -2,106 +2,6 @@
   <channel id="FCTV">
     <display-name>Fort Collins TV</display-name>
   </channel>
-  <programme start="20261128053000 -0700" stop="20261128060517 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Let's Talk with Mark Koebrich - Winter Preparedness</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128063000 -0700" stop="20261128065741 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Connected Colorado: Wellness and Community</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128070000 -0700" stop="20261128072452 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Extreme Workout 6</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128073000 -0700" stop="20261128075951 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Eat Well Be Happy - Blue Corn Polenta, Salad &amp; Creme Caramel</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128080000 -0700" stop="20261128082119 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Community Garden</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128090000 -0700" stop="20261128091010 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 5</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128091010 -0700" stop="20261128091915 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 4</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128091915 -0700" stop="20261128092400 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024: Episode 6</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128100000 -0700" stop="20261128105638 -0700" channel="FCTV" clumpidx="0/1">
-    <title>KRFC RadioVision: Earl Nelson And The Company</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128113000 -0700" stop="20261128114812 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Scientists in Action</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128114812 -0700" stop="20261128115914 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Scientists in Action: Pikas</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128120000 -0700" stop="20261128132324 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Budget Hearing &amp; Landfill Rates Increase 11/9/26</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128140000 -0700" stop="20261128142758 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Red Rocks Premieres - Ramakhandra</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128143000 -0700" stop="20261128145647 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Gifts of Gratitude</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128150000 -0700" stop="20261128151930 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Community Check up - Cancer</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128160000 -0700" stop="20261128162459 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Reality Cooking - Workout Breakfast</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128163000 -0700" stop="20261128165641 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fit for Duty - Plyometric Drills</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128170000 -0700" stop="20261128180029 -0700" channel="FCTV" clumpidx="0/1">
-    <title>KRFC RadioVision - Fancy Bits</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128180029 -0700" stop="20261128181829 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Smart Money: Are People Retiring Later?</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128190000 -0700" stop="20261128190512 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View: Native Gardens at the Gardens on Spring Creek</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128190512 -0700" stop="20261128191050 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View: Busy Beavers - Partners in Watershed Protection</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128191050 -0700" stop="20261128191318 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View: Graffiti</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128191318 -0700" stop="20261128191501 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View: Indoor Air Quality</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128193000 -0700" stop="20261128195741 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Connected Colorado: Wellness and Community</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
-  <programme start="20261128200000 -0700" stop="20261128205912 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Navigating Perilous Waters at the Edge of Glaciers to Understand Sea Level Rise</title>
-    <episode-num system="original-air-date">2026-11-28</episode-num>
-  </programme>
   <programme start="20261129053000 -0700" stop="20261129053748 -0700" channel="FCTV" clumpidx="0/1">
     <title>Out of the Box - Fort Collins Water Distribution</title>
     <episode-num system="original-air-date">2026-11-29</episode-num>
@@ -265,5 +165,25 @@
   <programme start="20261130183000 -0700" stop="20261130195324 -0700" channel="FCTV" clumpidx="0/1">
     <title>Larimer County Budget Hearing &amp; Landfill Rates Increase 11/9/26</title>
     <episode-num system="original-air-date">2026-11-30</episode-num>
+  </programme>
+  <programme start="20261201070000 -0700" stop="20261201072500 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fit for Duty - Pilates</title>
+    <episode-num system="original-air-date">2026-12-01</episode-num>
+  </programme>
+  <programme start="20261201080000 -0700" stop="20261201082237 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Don't Touch My Fur!</title>
+    <episode-num system="original-air-date">2026-12-01</episode-num>
+  </programme>
+  <programme start="20261201090000 -0700" stop="20261201120000 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Larimer County Administrative Matters Meeting</title>
+    <episode-num system="original-air-date">2026-12-01</episode-num>
+  </programme>
+  <programme start="20261201143000 -0700" stop="20261201145527 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Possum Finds His Solo</title>
+    <episode-num system="original-air-date">2026-12-01</episode-num>
+  </programme>
+  <programme start="20261201170000 -0700" stop="20261201220000 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fort Collins City Council Regular Meeting 5:00 PM</title>
+    <episode-num system="original-air-date">2026-12-01</episode-num>
   </programme>
 </tv>
