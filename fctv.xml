@@ -2,82 +2,6 @@
   <channel id="FCTV">
     <display-name>Fort Collins TV</display-name>
   </channel>
-  <programme start="20261203053000 -0700" stop="20261203053402 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Out of the Box - Rain Gardens</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203053402 -0700" stop="20261203054012 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Out of the Box - FCMOD</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203054012 -0700" stop="20261203054752 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Out of the Box - Pianos About Town</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203063000 -0700" stop="20261203065741 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Connected Colorado: Wellness and Community</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203070000 -0700" stop="20261203072750 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fit for Duty - Yoga</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203073000 -0700" stop="20261203075512 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Reality Cooking - Spring Rolls</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203080000 -0700" stop="20261203082742 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: The Story of You</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203090000 -0700" stop="20261203102324 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Budget Hearing &amp; Landfill Rates Increase 11/9/26</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203103000 -0700" stop="20261203104812 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Scientists in Action</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203104812 -0700" stop="20261203105914 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Scientists in Action: Pikas</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203110000 -0700" stop="20261203120813 -0700" channel="FCTV" clumpidx="0/1">
-    <title>KRFC RadioVision - Friendly Reminders</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203123000 -0700" stop="20261203123512 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View: Native Gardens at the Gardens on Spring Creek</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203133000 -0700" stop="20261203141019 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Student Success in a Changing Job Market: Career Technical Education</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203143000 -0700" stop="20261203145710 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: It’s Time to Celebrate!</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203160000 -0700" stop="20261203163000 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Eat Well Be Happy - Spinach Lentil Salad</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203163000 -0700" stop="20261203165452 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Extreme Workout 6</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203170000 -0700" stop="20261203170512 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View: Native Gardens at the Gardens on Spring Creek</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203173000 -0700" stop="20261203175841 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Book Lust - Blaine Harden</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
-  <programme start="20261203183000 -0700" stop="20261203195324 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Budget Hearing &amp; Landfill Rates Increase 11/9/26</title>
-    <episode-num system="original-air-date">2026-12-03</episode-num>
-  </programme>
   <programme start="20261204053000 -0700" stop="20261204062901 -0700" channel="FCTV" clumpidx="0/1">
     <title>Ask A Scientist - Birds</title>
     <episode-num system="original-air-date">2026-12-04</episode-num>
@@ -241,5 +165,81 @@
   <programme start="20261205200000 -0700" stop="20261205205912 -0700" channel="FCTV" clumpidx="0/1">
     <title>Navigating Perilous Waters at the Edge of Glaciers to Understand Sea Level Rise</title>
     <episode-num system="original-air-date">2026-12-05</episode-num>
+  </programme>
+  <programme start="20261206053000 -0700" stop="20261206053748 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Fort Collins Water Distribution</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206053748 -0700" stop="20261206054227 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Great Western Sugar Company Effluent Flume &amp; Bridge at Kingfisher Point</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206054227 -0700" stop="20261206054940 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Art in Public Places</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206063000 -0700" stop="20261206065741 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Connected Colorado: Wellness and Community</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206070000 -0700" stop="20261206072517 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Extreme Conditioning Workout 2 - Arms, Back &amp; Legs</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206073000 -0700" stop="20261206075955 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Eat Well, Be Happy - Veggies!</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206080000 -0700" stop="20261206082305 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Awesome Possum</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206090000 -0700" stop="20261206125626 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fort Collins City Council Regular Meeting 12/1/26</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206133000 -0700" stop="20261206135207 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Trail Savvy Dogs: Full Season</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206143000 -0700" stop="20261206145628 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Sweet Drum Dreams</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206153000 -0700" stop="20261206163126 -0700" channel="FCTV" clumpidx="0/1">
+    <title>KRFC RadioVision - Al's Hwy50</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206163126 -0700" stop="20261206165504 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fit for Duty - Kickboxing</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206170000 -0700" stop="20261206182324 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Larimer County Budget Hearing &amp; Landfill Rates Increase 11/9/26</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206183000 -0700" stop="20261206183756 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Farm to Fork</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206183756 -0700" stop="20261206184523 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Nature in the City</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206184523 -0700" stop="20261206185319 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Natural Areas</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206190000 -0700" stop="20261206191748 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Community Checkup - Mental Health</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206193000 -0700" stop="20261206195755 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Red Rocks Premieres - Spirettes</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
+  </programme>
+  <programme start="20261206200000 -0700" stop="20261206202741 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Connected Colorado: Wellness and Community</title>
+    <episode-num system="original-air-date">2026-12-06</episode-num>
   </programme>
 </tv>
