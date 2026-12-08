@@ -2,54 +2,6 @@
   <channel id="FCTV">
     <display-name>Fort Collins TV</display-name>
   </channel>
-  <programme start="20261207060000 -0700" stop="20261207065643 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Ask A Scientist - Bats</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207070000 -0700" stop="20261207072750 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fit for Duty - Yoga</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207073000 -0700" stop="20261207075951 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Eat Well Be Happy - Blue Corn Polenta, Salad &amp; Creme Caramel</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207080000 -0700" stop="20261207082726 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: You're the Bee's Knees</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207090000 -0700" stop="20261207092741 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Connected Colorado: Wellness and Community</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207100000 -0700" stop="20261207100445 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024: Episode 6</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207100445 -0700" stop="20261207101350 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 4</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207110000 -0700" stop="20261207120000 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County BOCC Work Session 12/7/26, 11 a.m.</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207123000 -0700" stop="20261207125824 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Connected Colorado: Celebrating Animals</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207133000 -0700" stop="20261207143000 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County BOCC Work Session 12/7/26, 1:30 p.m.</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207150000 -0700" stop="20261207170000 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Land Use Meeting 12/7/26, 3 p.m.</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
-  <programme start="20261207170000 -0700" stop="20261207190000 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fort Collins Urban Renewal Authority Board Meeting 12/7/26</title>
-    <episode-num system="original-air-date">2026-12-07</episode-num>
-  </programme>
   <programme start="20261208053000 -0700" stop="20261208073000 -0700" channel="FCTV" clumpidx="0/1">
     <title>Larimer County Land Use Meeting 12/7/26, 3 p.m.</title>
     <episode-num system="original-air-date">2026-12-08</episode-num>
@@ -90,6 +42,18 @@
     <title>Fort Collins City Council Work Session 6:00 PM</title>
     <episode-num system="original-air-date">2026-12-08</episode-num>
   </programme>
+  <programme start="20261209053000 -0700" stop="20261209053439 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Great Western Sugar Company Effluent Flume &amp; Bridge at Kingfisher Point</title>
+    <episode-num system="original-air-date">2026-12-09</episode-num>
+  </programme>
+  <programme start="20261209053439 -0700" stop="20261209054152 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Art in Public Places</title>
+    <episode-num system="original-air-date">2026-12-09</episode-num>
+  </programme>
+  <programme start="20261209054152 -0700" stop="20261209054948 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Out of the Box - Farm to Fork</title>
+    <episode-num system="original-air-date">2026-12-09</episode-num>
+  </programme>
   <programme start="20261209080000 -0700" stop="20261209082154 -0700" channel="FCTV" clumpidx="0/1">
     <title>Look, Listen + Learn: Elders</title>
     <episode-num system="original-air-date">2026-12-09</episode-num>
@@ -101,5 +65,13 @@
   <programme start="20261209143000 -0700" stop="20261209145643 -0700" channel="FCTV" clumpidx="0/1">
     <title>Look, Listen + Learn: Proud to Be Me</title>
     <episode-num system="original-air-date">2026-12-09</episode-num>
+  </programme>
+  <programme start="20261210143000 -0700" stop="20261210145656 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: The Power of Passion</title>
+    <episode-num system="original-air-date">2026-12-10</episode-num>
+  </programme>
+  <programme start="20261210163000 -0700" stop="20261210165332 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Extreme Conditioning Workout 4 - Core, Shoulders, &amp; Back</title>
+    <episode-num system="original-air-date">2026-12-10</episode-num>
   </programme>
 </tv>
