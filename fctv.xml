@@ -2,42 +2,6 @@
   <channel id="FCTV">
     <display-name>Fort Collins TV</display-name>
   </channel>
-  <programme start="20261208053000 -0700" stop="20261208063049 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Land Use Meeting 12/7/26, 3 p.m.</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
-  <programme start="20261208120000 -0700" stop="20261208132033 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fort Collins Urban Renewal Authority Board Meeting 12/7/26</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
-  <programme start="20261208140000 -0700" stop="20261208140751 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2023 Episode 3</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
-  <programme start="20261208140751 -0700" stop="20261208141656 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 4</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
-  <programme start="20261208141656 -0700" stop="20261208142706 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 5</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
-  <programme start="20261208143000 -0700" stop="20261208145149 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Helping Others</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
-  <programme start="20261208160000 -0700" stop="20261208162959 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Eat Well, Be Happy - Shrimp Tacos</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
-  <programme start="20261208163000 -0700" stop="20261208165517 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Extreme Conditioning Workout 2 - Arms, Back &amp; Legs</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
-  <programme start="20261208180000 -0700" stop="20261208210000 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fort Collins City Council Work Session 6:00 PM</title>
-    <episode-num system="original-air-date">2026-12-08</episode-num>
-  </programme>
   <programme start="20261209053000 -0700" stop="20261209053439 -0700" channel="FCTV" clumpidx="0/1">
     <title>Out of the Box - Great Western Sugar Company Effluent Flume &amp; Bridge at Kingfisher Point</title>
     <episode-num system="original-air-date">2026-12-09</episode-num>
@@ -74,7 +38,7 @@
     <title>Larimer County BOCC Work Session 12/7/26, 11 a.m.</title>
     <episode-num system="original-air-date">2026-12-09</episode-num>
   </programme>
-  <programme start="20261209090000 -0700" stop="20261209130000 -0700" channel="FCTV" clumpidx="0/1">
+  <programme start="20261209090000 -0700" stop="20261209110742 -0700" channel="FCTV" clumpidx="0/1">
     <title>Fort Collins City Council Work Session 12/8/26</title>
     <episode-num system="original-air-date">2026-12-09</episode-num>
   </programme>
@@ -201,5 +165,93 @@
   <programme start="20261210193000 -0700" stop="20261210194748 -0700" channel="FCTV" clumpidx="0/1">
     <title>Community Checkup - Mental Health</title>
     <episode-num system="original-air-date">2026-12-10</episode-num>
+  </programme>
+  <programme start="20261211053000 -0700" stop="20261211062901 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Ask A Scientist - Birds</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211063000 -0700" stop="20261211063538 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View: Busy Beavers - Partners in Watershed Protection</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211063538 -0700" stop="20261211063721 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View: Indoor Air Quality</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211063721 -0700" stop="20261211064206 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View 2024: Episode 6</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211070000 -0700" stop="20261211072338 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fit for Duty - Kickboxing</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211073000 -0700" stop="20261211075912 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Eat Well, Be Happy - Mushroom Stew, Butternut Squash Curry</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211080000 -0700" stop="20261211082340 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Sensible Senses S3 E9</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211090000 -0700" stop="20261211095342 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Book Lust - Melinda Gates</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211103000 -0700" stop="20261211110644 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Brewing Brilliance: Beer Study and Practice</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211110644 -0700" stop="20261211111329 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Careers in the Brewing Industry</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211113000 -0700" stop="20261211114812 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Scientists in Action</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211114812 -0700" stop="20261211115914 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Scientists in Action: Pikas</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211123000 -0700" stop="20261211123512 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View: Native Gardens at the Gardens on Spring Creek</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211130000 -0700" stop="20261211132741 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Connected Colorado: Wellness and Community</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211133000 -0700" stop="20261211140517 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Let's Talk with Mark Koebrich - Winter Preparedness</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211143000 -0700" stop="20261211143354 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Art Zone: Mural Masters</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211143354 -0700" stop="20261211144002 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Art Zone: Peter Malarkey: Social Landscapes</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211144002 -0700" stop="20261211144643 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Art Zone: The Golden Cage: Trapped at Work</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211150000 -0700" stop="20261211155309 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Historic Homes Presentation 2024</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211160000 -0700" stop="20261211162426 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Reality Cooking - Maldovan Peppers</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211163000 -0700" stop="20261211165750 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fit for Duty - Yoga</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
+  </programme>
+  <programme start="20261211180000 -0700" stop="20261211200742 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fort Collins City Council Work Session 12/8/26</title>
+    <episode-num system="original-air-date">2026-12-11</episode-num>
   </programme>
 </tv>
