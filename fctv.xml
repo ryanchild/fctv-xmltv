@@ -2,74 +2,6 @@
   <channel id="FCTV">
     <display-name>Fort Collins TV</display-name>
   </channel>
-  <programme start="20261216053000 -0700" stop="20261216053610 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Out of the Box - FCMOD</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216053610 -0700" stop="20261216054012 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Out of the Box - Rain Gardens</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216054012 -0700" stop="20261216054752 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Out of the Box - Pianos About Town</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216063000 -0700" stop="20261216064010 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 5</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216064010 -0700" stop="20261216064915 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 4</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216070000 -0700" stop="20261216072641 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fit for Duty - Plyometric Drills</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216073000 -0700" stop="20261216075704 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Reality Cooking - Healthy Heart</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216080000 -0700" stop="20261216082447 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Routines</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216090000 -0700" stop="20261216110733 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fort Collins City Council Regular Meeting 12/15/26</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216130000 -0700" stop="20261216131812 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Scientists in Action</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216131812 -0700" stop="20261216132914 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Scientists in Action: Pikas</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216133000 -0700" stop="20261216135849 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Book Lust - Stephen Mack Jones</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216143000 -0700" stop="20261216145157 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Change</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216150000 -0700" stop="20261216154054 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Winter Cycling 101</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216160000 -0700" stop="20261216162609 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Eat Well, Be Happy - Pear-Apple Sauce and Cacao Coconut Squares</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216163000 -0700" stop="20261216165333 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Extreme Conditioning Workout 3 - Arms, Chest &amp; Legs</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
-  <programme start="20261216180000 -0700" stop="20261216220000 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Planning Commission Meeting 6:00 PM</title>
-    <episode-num system="original-air-date">2026-12-16</episode-num>
-  </programme>
   <programme start="20261217053000 -0700" stop="20261217053756 -0700" channel="FCTV" clumpidx="0/1">
     <title>Out of the Box - Farm to Fork</title>
     <episode-num system="original-air-date">2026-12-17</episode-num>
@@ -193,5 +125,33 @@
   <programme start="20261218180000 -0700" stop="20261218200733 -0700" channel="FCTV" clumpidx="0/1">
     <title>Fort Collins City Council Regular Meeting 12/15/26</title>
     <episode-num system="original-air-date">2026-12-18</episode-num>
+  </programme>
+  <programme start="20261219070000 -0700" stop="20261219072100 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Enjoy the Ride:  Essential Bicycling Skills</title>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+  </programme>
+  <programme start="20261219073000 -0700" stop="20261219075950 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Eat Well Be Happy - Bread, Soup &amp; Salad</title>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+  </programme>
+  <programme start="20261219080000 -0700" stop="20261219082614 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Seeking Justice</title>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+  </programme>
+  <programme start="20261219100000 -0700" stop="20261219110029 -0700" channel="FCTV" clumpidx="0/1">
+    <title>KRFC RadioVision - Fancy Bits</title>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+  </programme>
+  <programme start="20261219143000 -0700" stop="20261219145522 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Decisions, Decisions</title>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+  </programme>
+  <programme start="20261219163000 -0700" stop="20261219165452 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Extreme Workout 6</title>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+  </programme>
+  <programme start="20261219170000 -0700" stop="20261219175828 -0700" channel="FCTV" clumpidx="0/1">
+    <title>KRFC RadioVision - White Rose Motor Oil</title>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
   </programme>
 </tv>
