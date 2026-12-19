@@ -2,46 +2,6 @@
   <channel id="FCTV">
     <display-name>Fort Collins TV</display-name>
   </channel>
-  <programme start="20261218053000 -0700" stop="20261218062959 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Discovery Live: Ask a Scientist</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218063000 -0700" stop="20261218063445 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024: Episode 6</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218063445 -0700" stop="20261218063957 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View: Native Gardens at the Gardens on Spring Creek</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218063957 -0700" stop="20261218064902 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 4</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218070000 -0700" stop="20261218072308 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fit for Duty - Circuit Training</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218073000 -0700" stop="20261218075951 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Eat Well Be Happy - Blue Corn Polenta, Salad &amp; Creme Caramel</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218080000 -0700" stop="20261218082447 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Routines</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218090000 -0700" stop="20261218110848 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Planning &amp; Zoning Commission Regular Meeting 12/17/26</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218130000 -0700" stop="20261218145341 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Planning Commission Meeting 12/17/26</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
-  <programme start="20261218180000 -0700" stop="20261218200733 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fort Collins City Council Regular Meeting 12/15/26</title>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-  </programme>
   <programme start="20261219053000 -0700" stop="20261219061054 -0700" channel="FCTV" clumpidx="0/1">
     <title>Winter Cycling 101</title>
     <episode-num system="original-air-date">2026-12-19</episode-num>
@@ -169,5 +129,21 @@
   <programme start="20261220170000 -0700" stop="20261220205814 -0700" channel="FCTV" clumpidx="0/1">
     <title>Larimer County Planning Commission Meeting 12/16/26</title>
     <episode-num system="original-air-date">2026-12-20</episode-num>
+  </programme>
+  <programme start="20261221070000 -0700" stop="20261221072333 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Extreme Conditioning Workout 3 - Arms, Chest &amp; Legs</title>
+    <episode-num system="original-air-date">2026-12-21</episode-num>
+  </programme>
+  <programme start="20261221073000 -0700" stop="20261221075512 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Reality Cooking - Spring Rolls</title>
+    <episode-num system="original-air-date">2026-12-21</episode-num>
+  </programme>
+  <programme start="20261221080000 -0700" stop="20261221082647 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Gifts of Gratitude</title>
+    <episode-num system="original-air-date">2026-12-21</episode-num>
+  </programme>
+  <programme start="20261221143000 -0700" stop="20261221145526 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Berry Good Blueberries</title>
+    <episode-num system="original-air-date">2026-12-21</episode-num>
   </programme>
 </tv>
