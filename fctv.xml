@@ -2,34 +2,6 @@
   <channel id="FCTV">
     <display-name>Fort Collins TV</display-name>
   </channel>
-  <programme start="20261220070000 -0700" stop="20261220072332 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Extreme Conditioning Workout 4 - Core, Shoulders, &amp; Back</title>
-    <episode-num system="original-air-date">2026-12-20</episode-num>
-  </programme>
-  <programme start="20261220073000 -0700" stop="20261220075955 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Eat Well, Be Happy - Breakfast</title>
-    <episode-num system="original-air-date">2026-12-20</episode-num>
-  </programme>
-  <programme start="20261220080000 -0700" stop="20261220082647 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Gifts of Gratitude</title>
-    <episode-num system="original-air-date">2026-12-20</episode-num>
-  </programme>
-  <programme start="20261220090000 -0700" stop="20261220110733 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fort Collins City Council Regular Meeting 12/15/26</title>
-    <episode-num system="original-air-date">2026-12-20</episode-num>
-  </programme>
-  <programme start="20261220143000 -0700" stop="20261220145742 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: The Story of You</title>
-    <episode-num system="original-air-date">2026-12-20</episode-num>
-  </programme>
-  <programme start="20261220160000 -0700" stop="20261220165051 -0700" channel="FCTV" clumpidx="0/1">
-    <title>KRFC RadioVision - Ed Mozingo</title>
-    <episode-num system="original-air-date">2026-12-20</episode-num>
-  </programme>
-  <programme start="20261220170000 -0700" stop="20261220205814 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Planning Commission Meeting 12/16/26</title>
-    <episode-num system="original-air-date">2026-12-20</episode-num>
-  </programme>
   <programme start="20261221070000 -0700" stop="20261221072333 -0700" channel="FCTV" clumpidx="0/1">
     <title>Extreme Conditioning Workout 3 - Arms, Chest &amp; Legs</title>
     <episode-num system="original-air-date">2026-12-21</episode-num>
@@ -69,5 +41,17 @@
   <programme start="20261222180000 -0700" stop="20261222210000 -0700" channel="FCTV" clumpidx="0/1">
     <title>Fort Collins City Council Work Session 6:00 PM</title>
     <episode-num system="original-air-date">2026-12-22</episode-num>
+  </programme>
+  <programme start="20261223080000 -0700" stop="20261223082237 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Don't Touch My Fur!</title>
+    <episode-num system="original-air-date">2026-12-23</episode-num>
+  </programme>
+  <programme start="20261223090000 -0700" stop="20261223130000 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fort Collins City Council Work Session REPLAY Show</title>
+    <episode-num system="original-air-date">2026-12-23</episode-num>
+  </programme>
+  <programme start="20261223143000 -0700" stop="20261223145911 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Never Give Up...On Math</title>
+    <episode-num system="original-air-date">2026-12-23</episode-num>
   </programme>
 </tv>
