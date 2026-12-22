@@ -34,10 +34,6 @@
     <title>Look, Listen + Learn: Possum Finds His Solo</title>
     <episode-num system="original-air-date">2026-12-22</episode-num>
   </programme>
-  <programme start="20261222090000 -0700" stop="20261222120000 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Larimer County Administrative Matters Meeting 12/22/26</title>
-    <episode-num system="original-air-date">2026-12-22</episode-num>
-  </programme>
   <programme start="20261222123000 -0700" stop="20261222132859 -0700" channel="FCTV" clumpidx="0/1">
     <title>Ask A Scientist - Black-Footed Ferrets</title>
     <episode-num system="original-air-date">2026-12-22</episode-num>
@@ -166,7 +162,7 @@
     <title>Look, Listen + Learn: Never Give Up...On Math</title>
     <episode-num system="original-air-date">2026-12-23</episode-num>
   </programme>
-  <programme start="20261223150000 -0700" stop="20261223180000 -0700" channel="FCTV" clumpidx="0/1">
+  <programme start="20261223150000 -0700" stop="20261223161604 -0700" channel="FCTV" clumpidx="0/1">
     <title>Larimer County Administrative Matters Meeting 12/22/26</title>
     <episode-num system="original-air-date">2026-12-23</episode-num>
   </programme>
