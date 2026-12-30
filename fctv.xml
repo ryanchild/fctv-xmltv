@@ -2,98 +2,6 @@
   <channel id="FCTV">
     <display-name>Fort Collins TV</display-name>
   </channel>
-  <programme start="20261229063000 -0700" stop="20261229065804 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Connected Colorado: Sustainability</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229070000 -0700" stop="20261229072624 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Extreme Workout 7</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229073000 -0700" stop="20261229075957 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Eat Well, Be Happy - Veggies</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229080000 -0700" stop="20261229082159 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Loving Yourself</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229093000 -0700" stop="20261229101054 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Winter Cycling 101</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229110000 -0700" stop="20261229113517 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Let's Talk with Mark Koebrich - Winter Preparedness</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229123000 -0700" stop="20261229132901 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Ask A Scientist - Birds</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229140000 -0700" stop="20261229140445 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024: Episode 6</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229140445 -0700" stop="20261229141455 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 5</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229141455 -0700" stop="20261229142400 -0700" channel="FCTV" clumpidx="0/1">
-    <title>City View 2024 Episode 4</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229143000 -0700" stop="20261229145647 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Look, Listen + Learn: Gifts of Gratitude</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229153000 -0700" stop="20261229155530 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Snow B.A.S.I.C.S: Mountain Safety - 5 Critical Mistakes</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229160000 -0700" stop="20261229162704 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Reality Cooking - Healthy Heart</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229163000 -0700" stop="20261229165308 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Fit for Duty - Circuit Training</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229170000 -0700" stop="20261229171812 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Scientists in Action</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229171812 -0700" stop="20261229172914 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Scientists in Action: Pikas</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229173000 -0700" stop="20261229174800 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Smart Money: Are People Retiring Later?</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229180000 -0700" stop="20261229183644 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Brewing Brilliance: Beer Study and Practice</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229183644 -0700" stop="20261229184329 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Careers in the Brewing Industry</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229190000 -0700" stop="20261229192858 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Book Lust - Sonora Jha</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229193000 -0700" stop="20261229195758 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Red Rocks Premieres - Ramakhandra</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229203000 -0700" stop="20261229203921 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Community Checkup - Heart Health</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
-  <programme start="20261229213000 -0700" stop="20261229215737 -0700" channel="FCTV" clumpidx="0/1">
-    <title>Snow B.A.S.I.C.S: Mountain Safety  - Snow Safety &amp; Awareness</title>
-    <episode-num system="original-air-date">2026-12-29</episode-num>
-  </programme>
   <programme start="20261230053000 -0700" stop="20261230053439 -0700" channel="FCTV" clumpidx="0/1">
     <title>Out of the Box - Great Western Sugar Company Effluent Flume &amp; Bridge at Kingfisher Point</title>
     <episode-num system="original-air-date">2026-12-30</episode-num>
@@ -285,5 +193,113 @@
   <programme start="20261231213000 -0700" stop="20261231215737 -0700" channel="FCTV" clumpidx="0/1">
     <title>Snow B.A.S.I.C.S: Mountain Safety  - Snow Safety &amp; Awareness</title>
     <episode-num system="original-air-date">2026-12-31</episode-num>
+  </programme>
+  <programme start="20270101053000 -0700" stop="20270101062643 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Ask A Scientist - Bats</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101063000 -0700" stop="20270101063512 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View: Native Gardens at the Gardens on Spring Creek</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101063512 -0700" stop="20270101064050 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View: Busy Beavers - Partners in Watershed Protection</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101064050 -0700" stop="20270101064535 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View 2024: Episode 6</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101070000 -0700" stop="20270101072452 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Extreme Workout 6</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101073000 -0700" stop="20270101075459 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Reality Cooking - Workout Breakfast</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101080000 -0700" stop="20270101082305 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Awesome Possum</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101090000 -0700" stop="20270101092741 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Connected Colorado: Wellness and Community</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101100000 -0700" stop="20270101102724 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Book Lust - Candace Robb</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101110000 -0700" stop="20270101113644 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Brewing Brilliance: Beer Study and Practice</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101113644 -0700" stop="20270101114329 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Careers in the Brewing Industry</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101123000 -0700" stop="20270101125530 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Snow B.A.S.I.C.S: Mountain Safety - 5 Critical Mistakes</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101130000 -0700" stop="20270101132824 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Connected Colorado: Celebrating Animals</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101133000 -0700" stop="20270101140517 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Let's Talk with Mark Koebrich - Winter Preparedness</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101143000 -0700" stop="20270101145704 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Look, Listen + Learn: Communication Matters</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101150000 -0700" stop="20270101150354 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Art Zone: Mural Masters</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101153000 -0700" stop="20270101155207 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Trail Savvy Dogs: Full Season</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101160000 -0700" stop="20270101162922 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Eat Well Be Happy - Pasta, Cauliflower &amp; Chicken Wings</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101163000 -0700" stop="20270101165641 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Fit for Duty - Plyometric Drills</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101180000 -0700" stop="20270101181010 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View 2024 Episode 5</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101181010 -0700" stop="20270101181915 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View 2024 Episode 4</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101181915 -0700" stop="20270101182706 -0700" channel="FCTV" clumpidx="0/1">
+    <title>City View 2023 Episode 3</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101183000 -0700" stop="20270101184812 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Scientists in Action</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101184812 -0700" stop="20270101185914 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Scientists in Action: Pikas</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101193000 -0700" stop="20270101195758 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Red Rocks Premieres - Ramakhandra</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101203000 -0700" stop="20270101205702 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Community Check Up - Lung Health</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
+  </programme>
+  <programme start="20270101213000 -0700" stop="20270101215737 -0700" channel="FCTV" clumpidx="0/1">
+    <title>Snow B.A.S.I.C.S: Mountain Safety  - Snow Safety &amp; Awareness</title>
+    <episode-num system="original-air-date">2027-01-01</episode-num>
   </programme>
 </tv>
